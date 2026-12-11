@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Restaurant Billing System</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f4f4f4;
+            text-align: center;
+            margin: 0;
+        }
+        header {
+            background: #222;
+            color: white;
+            padding: 20px;
+        }
+        .bill {
+            background: white;
+            max-width: 400px;
+            margin: 30px auto;
+            padding: 25px;
+            border-radius: 12px;
+        }
+        input {
+            padding: 12px;
+            margin: 10px;
+            width: 80%;
+        }
+        button {
+            background: #e65c00;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+        }
+        #total {
+            color: green;
+            font-size: 24px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Restaurant Billing</h1>
+</header>
+
+<div class="bill">
+    <h2>Customer Bill</h2>
+
+    <input type="text" id="customer"
+           placeholder="Customer Name">
+
+    <input type="number" id="price"
+           placeholder="Food Price">
+
+    <input type="number" id="quantity"
+           placeholder="Quantity">
+
+    <button onclick="calculateBill()">
+        Calculate Bill
+    </button>
+
+    <h3>Total Amount</h3>
+    <p id="total">₹0</p>
+</div>
+
+<script>
+function calculateBill() {
+    let price = Number(document.getElementById("price").value);
+    let quantity = Number(document.getElementById("quantity").value);
+
+    if (price <= 0 || quantity <= 0) {
+        alert("Enter valid price and quantity");
+        return;
+    }
+
+    let total = price * quantity;
+
+    document.getElementById("total").innerText =
+        "₹" + total.toFixed(2);
+}
+</script>
+
+</body>
+</html>
