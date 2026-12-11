@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Customer Orders</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f4f4f4;
+            text-align: center;
+        }
+        h1 {
+            background: #222;
+            color: white;
+            padding: 25px;
+        }
+        .order {
+            background: white;
+            margin: 20px auto;
+            padding: 25px;
+            max-width: 350px;
+            border-radius: 10px;
+        }
+        input {
+            padding: 12px;
+            margin: 8px;
+            width: 80%;
+        }
+        button {
+            background: #e65c00;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Place Your Order</h1>
+
+    <div class="order">
+        <h2>Customer Details</h2>
+        <input type="text" placeholder="Customer Name">
+        <input type="text" placeholder="Food Item">
+        <input type="number" placeholder="Quantity">
+        <input type="text" placeholder="Phone Number">
+        <button onclick="alert('Order submitted!')">
+            Submit Order
+        </button>
+    </div>
+</body>
+</html>
